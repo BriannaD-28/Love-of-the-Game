@@ -18,13 +18,13 @@ body {
 }
 
 #left-paddle {
-  background-color: red;
+  background-color: black;
   left: 10px;
   height: 25px;
 }
 
 #right-paddle {
-  background-color: red;
+  background-color: black;
   right: 10px;
  
   
@@ -88,7 +88,7 @@ body {
   display: block;
   position: absolute;
   font-family: comic-sans;
-  color: red;
+  color: white;
   top: 0;
 }
 
