@@ -49,7 +49,7 @@ soundArray.push(wallSound); //add sound to list of sounds
 export var paddleSound = new soundFile("benkirb-shine-1-268902.mp3");
 soundArray.push(paddleSound);
 
-export var scoreSound = new soundFile("silence.mp3");
+export var scoreSound = new soundFile("wall.mp3");
 soundArray.push(scoreSound);
 
 export var ambientSound = new soundFile("universfield-heartbeat-single-383748.mp3");
